@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100vh;
+  width: 28vw;
+  margin: 0 auto;
+  background-color: #efeaea;
+}
+
+.main h2 {
+  margin-left: 25px;
+  margin-bottom: 10px;
+}
+
+.main p {
+  margin-left: 25px;
+  line-height: 1.4rem;
+  margin-bottom: 24px;
+}
+.form {
+  width: 99%;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.btn a {
+  display: block;
+  text-decoration: none;
+  background: rgb(99, 41, 165);
+  color: white;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  width: 90%;
+}
+
+.btn button {
+  background: rgb(181, 146, 213);
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn button {
+  width: 90%;
+  margin: 5px auto;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn button:last-child {
+  background-color: rgb(181, 146, 213);
+  font-weight: 600;
+}

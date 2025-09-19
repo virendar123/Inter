@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100vh;
+  width: 28vw;
+  margin: 0 auto;
+  background-color: #efeaea;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 92%;
+
+  margin-top: 20px;
+}
+
+.form h2 {
+  margin-bottom: 20px;
+  line-height: 32px;
+  color: #222;
+}
+form p {
+  word-spacing: 2px;
+  line-height: 20px;
+  margin-bottom: 15px;
+}
+
+/* Floating Input Field */
+.inputField {
+  position: relative;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.inputField input {
+  width: 100%;
+  padding: 12px 10px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  outline: none;
+  background: transparent;
+}
+
+.inputField input:focus {
+  border-color: rgb(99, 41, 165);
+  box-shadow: 0 0 4px rgba(99, 41, 165, 0.3);
+}
+
+.inputField label {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  font-size: 16px;
+  color: #777;
+  pointer-events: none;
+  transition: 0.3s ease;
+  background: #efeaea; /* border overlap avoid */
+  padding: 0 4px;
+}
+
+/* Floating condition */
+.inputField input:focus + label,
+.inputField input:valid + label {
+  top: -8px;
+  left: 8px;
+  font-size: 12px;
+  color: rgb(99, 41, 165);
+}
+
+.inputField sup {
+  color: red;
+}
+.agency {
+  margin-left: 20px;
+}
+
+/* Buttons */
+.btn {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: 20px auto;
+  gap: 10px;
+}
+
+.btn a,
+.btn button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn a {
+  background: rgb(99, 41, 165);
+  color: white;
+}
+
+.btn button {
+  background: rgb(181, 146, 213);
+  color: black;
+}
+.bottomBtn {
+  width: 100%;
+  display: flex;
+}
+
+.createAccount {
+  width: 100%;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: rgb(99, 41, 165);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+.createAccount:hover {
+  background: rgb(120, 60, 190);
+}
